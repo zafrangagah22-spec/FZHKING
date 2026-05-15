@@ -1,2 +1,0 @@
-# FZHKING
-Buat beli
